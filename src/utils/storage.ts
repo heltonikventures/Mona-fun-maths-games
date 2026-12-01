@@ -28,21 +28,21 @@ export const DEFAULT_PROFILE: UserProfile = {
   customGames: [
     {
       id: 'default_market_challenge',
-      title: 'Lagos Market Challenge',
-      description: 'Test your shopping smarts at Balogun and Tejuosho markets!',
+      title: 'Maiduguri Monday Market Challenge',
+      description: 'Test your shopping smarts at Monday Market and Custom Market in Maiduguri!',
       targetLevel: 'Primary 5',
       topic: 'Money & Naira Maths',
       createdAt: new Date().toISOString(),
       questions: [
         {
-          question: "Titi buys 2 loaves of Agege bread for ₦800 each and butter for ₦600. How much is the total?",
+          question: "Fatima buys 2 loaves of fresh gurasa bread at Custom Market for ₦800 each and butter for ₦600. How much is the total?",
           options: ["₦1,800", "₦2,000", "₦2,200", "₦2,400"],
           correctAnswer: "₦2,200",
           explanation: "(2 × 800) + 600 = 1,600 + 600 = ₦2,200.",
           hint: "Multiply 2 by 800, then add 600."
         },
         {
-          question: "If a pack of plantain chips is sold for ₦250, how much will 6 packs cost?",
+          question: "If a pack of spicy kilishi at Baga Road is sold for ₦250, how much will 6 packs cost?",
           options: ["₦1,250", "₦1,500", "₦1,750", "₦2,000"],
           correctAnswer: "₦1,500",
           explanation: "6 × ₦250 = ₦1,500.",

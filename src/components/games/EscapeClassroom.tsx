@@ -53,7 +53,7 @@ export const EscapeClassroom: React.FC<EscapeClassroomProps> = ({
       title: "School Bag Locker",
       location: "Corner Locker 12",
       icon: "🎒",
-      question: "Amara had ₦1000 and spent 3/5 of it on textbooks. What digit is in the hundreds place of the money she has left? (Left = ₦400)",
+      question: "Zainab had ₦1000 and spent 3/5 of it on textbooks at Monday Market. What digit is in the hundreds place of the money she has left? (Left = ₦400)",
       options: ["2", "4", "6", "8"],
       correctDigit: "4",
       solved: false
@@ -187,7 +187,7 @@ export const EscapeClassroom: React.FC<EscapeClassroomProps> = ({
             <span>📝</span> Scratchpad
           </button>
           <div className="text-xs text-amber-400 font-bold bg-amber-950/60 border border-amber-600/40 px-3 py-1.5 rounded-xl">
-            🚪 Escape the Classroom: Unity High
+            🚪 Escape the Classroom: Yerwa High, Maiduguri
           </div>
         </div>
       </div>

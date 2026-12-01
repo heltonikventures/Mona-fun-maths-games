@@ -195,7 +195,7 @@ function generateFallbackQuestion(level: string, topic: string, difficulty: stri
   const questionPool = [
     {
       level: 'Primary 1-3',
-      question: "Amara has ₦50 and buys sweet puff-puff for ₦20. How much money does she have left?",
+      question: "Hauwa has ₦50 and buys sweet kosai at Gwange for ₦20. How much money does she have left?",
       options: ["₦20", "₦30", "₦40", "₦70"],
       correctAnswer: "₦30",
       explanation: "Subtract ₦20 from ₦50: 50 - 20 = 30 naira remaining.",
@@ -204,16 +204,16 @@ function generateFallbackQuestion(level: string, topic: string, difficulty: stri
     },
     {
       level: 'Primary 1-3',
-      question: "Chidi bought 4 chin-chin bags on Monday and 5 bags on Tuesday. How many bags in total?",
+      question: "Ibrahim bought 4 bags of roasted groundnuts at Custom Market on Monday and 5 bags on Tuesday. How many bags in total?",
       options: ["7", "8", "9", "10"],
       correctAnswer: "9",
-      explanation: "Add the two amounts: 4 + 5 = 9 bags of chin-chin.",
+      explanation: "Add the two amounts: 4 + 5 = 9 bags of roasted groundnuts.",
       hint: "Add 4 and 5 together.",
       topic: "Addition & Subtraction"
     },
     {
       level: 'Primary 4-6',
-      question: "In Balogun Market, 1 basket of ripe tomatoes costs ₦1,500. How much will 4 baskets cost?",
+      question: "In Monday Market Maiduguri, 1 basket of ripe tomatoes costs ₦1,500. How much will 4 baskets cost?",
       options: ["₦4,500", "₦5,000", "₦6,000", "₦7,500"],
       correctAnswer: "₦6,000",
       explanation: "Multiply the price per basket by 4: ₦1,500 × 4 = ₦6,000.",
@@ -222,7 +222,7 @@ function generateFallbackQuestion(level: string, topic: string, difficulty: stri
     },
     {
       level: 'Primary 4-6',
-      question: "A Danfo bus carries 14 passengers. If the fare from Ikeja to CMS is ₦400 per person, how much does the conductor collect from 5 passengers?",
+      question: "A Borno Express bus carries 14 passengers. If the fare from Bulumkutu to Post Office Maiduguri is ₦400 per person, how much does the conductor collect from 5 passengers?",
       options: ["₦1,500", "₦2,000", "₦2,500", "₦3,000"],
       correctAnswer: "₦2,000",
       explanation: "5 passengers × ₦400 = ₦2,000.",
@@ -249,7 +249,7 @@ function generateFallbackQuestion(level: string, topic: string, difficulty: stri
     },
     {
       level: 'JSS 1-3',
-      question: "The Super Eagles played a match in Abuja. A ticket seller had a 20% discount on a ₦5,000 VIP ticket. What was the discounted price?",
+      question: "El-Kanemi Warriors played a match in Maiduguri. A ticket seller had a 20% discount on a ₦5,000 VIP ticket. What was the discounted price?",
       options: ["₦3,500", "₦4,000", "₦4,200", "₦4,500"],
       correctAnswer: "₦4,000",
       explanation: "20% of ₦5,000 = (20/100) × 5000 = ₦1,000 discount. Discounted price = 5000 - 1000 = ₦4,000.",
@@ -258,7 +258,7 @@ function generateFallbackQuestion(level: string, topic: string, difficulty: stri
     },
     {
       level: 'JSS 1-3',
-      question: "A football pitch at the National Stadium Lagos has a length of 100m and width of 60m. What is its perimeter?",
+      question: "A football pitch at El-Kanemi Stadium Maiduguri has a length of 100m and width of 60m. What is its perimeter?",
       options: ["160m", "320m", "6,000m²", "240m"],
       correctAnswer: "320m",
       explanation: "Perimeter of rectangle = 2 × (Length + Width) = 2 × (100 + 60) = 2 × 160 = 320m.",
@@ -276,7 +276,7 @@ function generateFallbackQuestion(level: string, topic: string, difficulty: stri
     },
     {
       level: 'SS 1-3',
-      question: "A trader in Onitsha Main Market bought goods for ₦40,000 and sold them for ₦52,000. Calculate the percentage profit.",
+      question: "A trader in Baga Road Market Maiduguri bought goods for ₦40,000 and sold them for ₦52,000. Calculate the percentage profit.",
       options: ["25%", "30%", "33.3%", "40%"],
       correctAnswer: "30%",
       explanation: "Profit = ₦52,000 - ₦40,000 = ₦12,000. Percentage profit = (12,000 / 40,000) × 100% = 30%.",
@@ -330,11 +330,12 @@ Target Audience:
 
 Instructions:
 1. Make problems mathematically rigorous and 100% accurate.
-2. Involve relatable Nigerian and African daily life:
+2. Involve relatable Maiduguri, Borno State, and Hausa daily life:
    - Currency: Naira (₦) and Kobo
-   - Places: Balogun Market Lagos, Ariaria Market Aba, Bodija Market Ibadan, Yankari Game Reserve, Zuma Rock, National Stadium, Lekki Tollgate, Onitsha Main Market.
-   - Food/snacks: Puff-puff, chin-chin, jollof rice, suya, akara, plantain chips, roasted corn.
-   - Daily activities: Danfo bus fares, Super Eagles football, inter-house sports, market transactions.
+   - Hausa names: Musa, Aisha, Ibrahim, Fatima, Yusuf, Zainab, Abubakar, Hauwa, Usman, Halima, Sadiq, Maryam.
+   - Places in Maiduguri: Monday Market (Kasuwar Litinin), Custom Market, Baga Road Market, Gamboru Market, Post Office Roundabout, Sanda Kyarimi Park, Lake Alau, Ramat Square, Shehu's Palace, El-Kanemi Stadium, University of Maiduguri (UNIMAID), Bulumkutu, Gwange, GRA.
+   - Food/snacks: Masa, kilishi, fura da nono, kosai, gurasa, suya, kunun aya, roasted groundnuts.
+   - Daily activities: Keke NAPEP & Borno Express bus fares, El-Kanemi Warriors football, inter-house sports, Maiduguri market transactions.
 3. Provide 4 unique multiple-choice options with exactly ONE correct answer.
 4. Provide a friendly hint and a clear step-by-step explanation.
 

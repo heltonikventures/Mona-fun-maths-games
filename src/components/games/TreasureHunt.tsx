@@ -184,7 +184,7 @@ export const TreasureHunt: React.FC<TreasureHuntProps> = ({
             <span>📝</span> Scratchpad
           </button>
           <div className="text-xs text-amber-400 font-bold bg-amber-950/60 border border-amber-600/40 px-3 py-1.5 rounded-xl">
-            🗺️ Treasure Hunt: Nok Kingdom
+            🗺️ Treasure Hunt: Kanem-Borno Kingdom
           </div>
         </div>
       </div>
@@ -224,7 +224,7 @@ export const TreasureHunt: React.FC<TreasureHuntProps> = ({
           <div>
             <h3 className="text-2xl font-bold text-white font-game">Crown Recovered!</h3>
             <p className="text-sm text-amber-300 mt-1">
-              You cracked all ancient mathematical seals and found the sacred Nok Golden Crown!
+              You cracked all ancient mathematical seals and found the sacred Kanem-Borno Golden Crown!
             </p>
           </div>
           <div className="bg-slate-800/80 p-4 rounded-xl border border-slate-700 max-w-xs mx-auto">

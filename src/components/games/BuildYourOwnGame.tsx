@@ -280,7 +280,7 @@ export const BuildYourOwnGame: React.FC<BuildYourOwnGameProps> = ({
                 type="text"
                 value={newTitle}
                 onChange={(e) => setNewTitle(e.target.value)}
-                placeholder="e.g. Lagos Super Market Challenge"
+                placeholder="e.g. Maiduguri Monday Market Challenge"
                 className="w-full px-3.5 py-2 bg-slate-800 border border-slate-700 rounded-xl text-white text-xs font-medium focus:outline-hidden focus:border-indigo-500"
               />
             </div>
@@ -290,7 +290,7 @@ export const BuildYourOwnGame: React.FC<BuildYourOwnGameProps> = ({
                 type="text"
                 value={newDesc}
                 onChange={(e) => setNewDesc(e.target.value)}
-                placeholder="e.g. Calculate correct change for mama Nkechi's stall"
+                placeholder="e.g. Calculate correct change for Hajiya Halima's stall"
                 className="w-full px-3.5 py-2 bg-slate-800 border border-slate-700 rounded-xl text-white text-xs font-medium focus:outline-hidden focus:border-indigo-500"
               />
             </div>

@@ -48,7 +48,7 @@ export const AITutorModal: React.FC<AITutorModalProps> = ({
     { label: '₦ 20% Discount on ₦5,000', query: 'How do I calculate a 20% discount on ₦5,000 ticket?' },
     { label: '📐 Perimeter of 100m × 60m', query: 'What is the perimeter of a football pitch measuring 100m by 60m?' },
     { label: '➗ How to Divide Fractions', query: 'Explain how to divide fractions like 2/3 divided by 4/5 with examples' },
-    { label: '🛒 Danfo Bus Fare Change', query: 'If a Danfo bus fare is ₦400 and I give ₦1,000 note for 2 people, what is my change?' }
+    { label: '🛒 Post Office Bus Fare Change', query: 'If a Borno Express bus fare from Bulumkutu to Post Office Maiduguri is ₦400 and I give ₦1,000 note for 2 people, what is my change?' }
   ];
 
   // Request solution from Mr Helton

@@ -167,7 +167,7 @@ export const MathsBasketball: React.FC<MathsBasketballProps> = ({
           <div className="text-6xl animate-bounce">🏀</div>
           <div>
             <h3 className="text-2xl sm:text-3xl font-extrabold text-white font-game">Full Time Buzzer!</h3>
-            <p className="text-sm text-orange-200 mt-1">Super Eagles Basketball Champion performance!</p>
+            <p className="text-sm text-orange-200 mt-1">El-Kanemi Warriors Basketball Champion performance!</p>
           </div>
 
           <div className="grid grid-cols-3 gap-3 max-w-sm mx-auto">

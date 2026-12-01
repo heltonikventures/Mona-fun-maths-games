@@ -107,8 +107,8 @@ export default function App() {
     {
       id: 'adventure' as GameModeId,
       title: 'Maths Adventure',
-      tagline: 'Journey Through Nigeria',
-      description: 'Conquer Balogun Market, Olumo Rock, Zuma Rock, & National Stadium!',
+      tagline: 'Journey Through Maiduguri',
+      description: "Conquer Monday Market, Sanda Kyarimi Park, Shehu's Palace, & El-Kanemi Stadium!",
       icon: '🗺️',
       color: 'from-amber-500 to-orange-600',
       badge: 'Story Quest',
@@ -126,7 +126,7 @@ export default function App() {
     {
       id: 'treasure' as GameModeId,
       title: 'Treasure Hunt',
-      tagline: 'Nok Mystery Grid',
+      tagline: 'Kanem-Borno Grid',
       description: 'Dig hidden island tiles, solve math locks, and find the ancient Golden Crown!',
       icon: '🗝️',
       color: 'from-emerald-600 to-teal-700',
@@ -162,7 +162,7 @@ export default function App() {
     {
       id: 'escape' as GameModeId,
       title: 'Escape the Classroom',
-      tagline: 'Unity High Mystery',
+      tagline: 'Yerwa High Mystery',
       description: 'Crack 4 interactive classroom clues before the school assembly bell!',
       icon: '🚪',
       color: 'from-cyan-600 to-blue-700',
@@ -318,13 +318,13 @@ export default function App() {
               <div className="relative z-10 max-w-2xl">
                 <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-gradient-to-r from-amber-500/20 to-pink-500/20 border border-amber-400/40 text-amber-200 text-xs font-bold mb-3">
                   <span className="text-base">⭐</span>
-                  <span>Mona's Maths Adventure • {profile.level} Global & Nigerian Edition</span>
+                  <span>Mona's Maths Adventure • {profile.level} Maiduguri & Nigerian Edition</span>
                 </div>
                 <h1 className="text-2xl sm:text-4xl font-extrabold text-white tracking-tight font-game leading-tight">
                   Play, Learn & Become a Maths Hero with Mona!
                 </h1>
                 <p className="text-slate-300 text-xs sm:text-sm mt-2 leading-relaxed">
-                  Conquer Mona's Adventure Islands (Addition Island, Subtraction Forest, Multiplication Mountain) alongside Nigerian Landmark Quests (Balogun Market, Zuma Rock, National Stadium) with instant AI step-by-step coaching.
+                  Conquer Mona's Lake Alau Islands alongside iconic Maiduguri Landmark Quests (Monday Market, Sanda Kyarimi Park, Shehu's Palace, El-Kanemi Stadium) with instant AI step-by-step coaching.
                 </p>
 
                 {/* Quick CTA Actions */}

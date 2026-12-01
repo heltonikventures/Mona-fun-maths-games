@@ -166,9 +166,9 @@ export const MathsAdventure: React.FC<MathsAdventureProps> = ({
           </button>
           <div className="text-right">
             <h2 className="text-xl sm:text-2xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-amber-400 to-orange-400 font-game">
-              Maths Adventure: Journey Through Nigeria
+              Maths Adventure: Journey Through Maiduguri
             </h2>
-            <p className="text-xs text-slate-400">Complete historical landmark quests to unlock new regions!</p>
+            <p className="text-xs text-slate-400">Complete Maiduguri & Borno landmark quests to unlock new regions!</p>
           </div>
         </div>
 

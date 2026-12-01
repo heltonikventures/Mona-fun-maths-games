@@ -136,7 +136,7 @@ export const ProfileModal: React.FC<ProfileModalProps> = ({
                   value={name}
                   onChange={(e) => setName(e.target.value)}
                   className="w-full px-3.5 py-2.5 bg-slate-800 border border-slate-700 rounded-xl text-white font-medium text-sm focus:outline-hidden focus:border-indigo-500 transition"
-                  placeholder="e.g. Chinedu, Amina, Tolu"
+                  placeholder="e.g. Musa, Aisha, Abubakar"
                 />
               </div>
 
